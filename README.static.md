@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero-static.svg" width="100%" alt="olá, eu sou o Federico: fundador da Find Be Tech, com a capivara dev de óculos escuros">
+  <img src="assets/hero-static.svg" width="100%" alt="olá, eu sou o Federico: cofundador da Find Be Tech, com a Frieren em pixel art num círculo mágico azul">
 </p>
 
 # Federico Martinez
 
-**Fundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
+**Cofundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
 
 Construo plataformas digitais que resolvem problemas reais e conectam pessoas.
-Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
+Vivo e compartilho os **Valores Dunamis**: um estilo de vida guiado pelo poder do Espírito Santo.
 
 <p>
   <a href="#projetos-em-destaque"><img src="assets/nav-projetos-static.svg" alt="Projetos" height="44"></a>
@@ -21,15 +21,15 @@ Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
 
 ## Projetos em destaque
 
-### 01 / Elo01
+### 01 / Valores Dunamis
 
-<a href="https://findbetech.com.br"><img src="assets/proj-elo01-static.svg" width="100%" alt="Elo01: plataforma web e mobile de escalas para igrejas"></a>
+<img src="assets/proj-dunamis-static.svg" width="100%" alt="Valores Dunamis: Dunamis life style e Identidade Dunamis. Atos 1:8">
 
-Plataforma web e mobile de escalas para igrejas: ministérios e voluntários organizados num só lugar.
+- **Dunamis life style**
+- **Identidade Dunamis**
 
-**Status:** em construção, com acesso antecipado · repositório privado
-
-<a href="https://findbetech.com.br"><img src="assets/btn-site-static.svg" alt="Ver o site" height="44"></a>
+> “Mas recebereis poder, ao descer sobre vós o Espírito Santo, e sereis minhas testemunhas tanto em Jerusalém como em toda a Judeia e Samaria e até aos confins da terra.”
+> — **Atos 1:8**
 
 ### 02 / Find Be Tech
 
@@ -53,5 +53,7 @@ Estúdio de tecnologia que cria plataformas digitais sob medida, num ciclo de qu
 </p>
 
 <p align="center">
-  <img src="assets/footer-static.svg" width="100%" alt="">
+  <img src="assets/footer-static.svg" width="100%" alt="Frieren correndo por um campo de flores azuis">
 </p>
+
+<sub>Sprite da Frieren: pet "Frieren 4" do <a href="https://codexpetdb.com/en/pets/frieren-4">codexpetdb.com</a> (fan art; Frieren © Kanehito Yamada e Tsukasa Abe).</sub>

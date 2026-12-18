@@ -1,27 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="152" height="44" viewBox="0 0 152 44" role="img" aria-label="Tecnologias"><title>Tecnologias</title><style>
-.capy{animation:bob 1.6s steps(2,jump-none) infinite}
-.hop{animation:hop 3.2s steps(1) infinite}
-.glint{animation:glint 4s steps(1) infinite}
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" role="img" aria-label="Tecnologias"><title>Tecnologias</title><style>
+.fr-idle{animation:fidle 1.2s steps(6) infinite}
+.fr-run{animation:frun .8s steps(8) infinite}
+.fr-wave{animation:fwave .9s steps(4) infinite}
+.fr-jump{animation:fjump 1s steps(5) infinite}
+@keyframes fidle{to{transform:translateX(-1152px)}}
+@keyframes frun{to{transform:translateX(-1536px)}}
+@keyframes fwave{to{transform:translateX(-768px)}}
+@keyframes fjump{to{transform:translateX(-960px)}}
+.spin{animation:spin 24s linear infinite;transform-box:view-box}
+.spinr{animation:spin 36s linear infinite reverse;transform-box:view-box}
 .tw{animation:tw 3s ease-in-out infinite}
-.tw2{animation:tw 3s ease-in-out 1.5s infinite}
+.tw2{animation:tw 3s ease-in-out 1s infinite}
+.tw3{animation:tw 3s ease-in-out 2s infinite}
+.fall{animation:fall 6s linear infinite}
+.fall2{animation:fall 8s linear 2s infinite}
+.fall3{animation:fall 7s linear 4s infinite}
+.sway{animation:sway 2.4s steps(2,jump-none) infinite}
+.sway2{animation:sway 2.4s steps(2,jump-none) 1.2s infinite}
 .cover{animation:type 7s steps(30,end) infinite}
 .done{animation:done 7s steps(1) infinite}
 .caret{animation:caret 1s steps(1) infinite}
 .arrow{animation:nudge 8s ease-in-out infinite}
-.pulse{animation:pulse 8s ease-in-out infinite}
+.pulse{animation:pulse 4s ease-in-out infinite}
 .step{animation:step 8s steps(1) infinite}
-.walk{animation:walk 14s linear infinite}
-.walkbob{animation:bob .5s steps(2,jump-none) infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}
-@keyframes hop{0%,80%,100%{transform:translateY(0)}84%,92%{transform:translateY(-2px)}}
-@keyframes glint{0%,70%,100%{opacity:0}74%,82%{opacity:1}}
-@keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+.walk{animation:walk 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tw{0%,100%{opacity:.2}50%{opacity:1}}
+@keyframes fall{0%{transform:translateY(-20px);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(120px);opacity:0}}
+@keyframes sway{0%,100%{transform:translateX(0)}50%{transform:translateX(1px)}}
 @keyframes type{0%{transform:translateX(0)}45%,100%{transform:translateX(330px)}}
 @keyframes done{0%,52%{opacity:0}55%,96%{opacity:1}100%{opacity:0}}
 @keyframes caret{0%,49%{opacity:1}50%,100%{opacity:0}}
 @keyframes nudge{0%,80%,100%{transform:translateX(0)}86%,92%{transform:translateX(3px)}}
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
 @keyframes step{0%,24%{transform:translateX(0)}25%,49%{transform:translateX(150px)}50%,74%{transform:translateX(300px)}75%,100%{transform:translateX(450px)}}
-@keyframes walk{0%{transform:translateX(-80px)}100%{transform:translateX(900px)}}
+@keyframes walk{0%{transform:translateX(-120px)}100%{transform:translateX(960px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.cover{display:none}}
-</style><rect x="1" y="6" width="150" height="32" rx="16" fill="#13271f" stroke="#23453a" stroke-width="1.5"/><text x="18" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#a6f0cd">Tecnologias</text><g class="arrow"><path d="M122 22h12m-5-5 5 5-5 5" fill="none" stroke="#a6f0cd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+</style><polygon points="8.0,6.0 148.0,6.0 148.0,9.0 151.0,9.0 151.0,12.0 154.0,12.0 154.0,32.0 151.0,32.0 151.0,35.0 148.0,35.0 148.0,38.0 8.0,38.0 8.0,35.0 5.0,35.0 5.0,32.0 2.0,32.0 2.0,12.0 5.0,12.0 5.0,9.0 8.0,9.0" fill="#111b45" stroke="#28377a" stroke-width="2" shape-rendering="crispEdges"/><text x="18" y="27" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#b4dcff">Tecnologias</text><g class="arrow"><path d="M126 22h12m-5-5 5 5-5 5" fill="none" stroke="#b4dcff" stroke-width="2" stroke-linecap="square"/></g></svg>
