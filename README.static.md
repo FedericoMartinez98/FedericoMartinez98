@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero-static.svg" width="100%" alt="olá, eu sou o Federico: fundador da Find Be Tech, com a capivara dev de óculos escuros">
+  <img src="assets/hero-static.svg" width="100%" alt="olá, eu sou o Federico: cofundador da Find Be Tech, com a Frieren em pixel art num círculo mágico azul">
 </p>
 
 # Federico Martinez
 
-**Fundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
+**Cofundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
 
 Construo plataformas digitais que resolvem problemas reais e conectam pessoas.
 Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
@@ -53,5 +53,7 @@ Estúdio de tecnologia que cria plataformas digitais sob medida, num ciclo de qu
 </p>
 
 <p align="center">
-  <img src="assets/footer-static.svg" width="100%" alt="">
+  <img src="assets/footer-static.svg" width="100%" alt="Frieren correndo por um campo de flores azuis">
 </p>
+
+<sub>Sprite da Frieren: pet "Frieren 4" do <a href="https://codexpetdb.com/en/pets/frieren-4">codexpetdb.com</a> (fan art; Frieren © Kanehito Yamada e Tsukasa Abe).</sub>
