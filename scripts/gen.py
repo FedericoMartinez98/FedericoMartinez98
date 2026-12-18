@@ -211,10 +211,10 @@ def hero():
     tx, ty, tw, th = 44, 200, 420, 72
     b.append(pixel_frame(tx, ty, tw, th, BG, LINE, 6))
     b.append(f'<text x="{tx+14}" y="{ty+20}" font-family="{MONO}" font-size="11" fill="{MUTED}">federico@grimorio:~</text>')
-    b.append(f'<text x="{tx+14}" y="{ty+40}" font-family="{MONO}" font-size="13" fill="{CYAN}">✦ <tspan fill="{TEXT}">conjurar elo01 --escala domingo</tspan></text>')
+    b.append(f'<text x="{tx+14}" y="{ty+40}" font-family="{MONO}" font-size="13" fill="{CYAN}">✦ <tspan fill="{TEXT}">conjurar dunamis --identidade</tspan></text>')
     b.append(f'<clipPath id="term"><rect x="{tx+2}" y="{ty+2}" width="{tw-4}" height="{th-4}"/></clipPath>')
     b.append(f'<g clip-path="url(#term)"><g class="cover"><rect x="{tx+30}" y="{ty+27}" width="380" height="18" fill="{BG}"/></g></g>')
-    b.append(f'<text class="done" x="{tx+14}" y="{ty+60}" font-family="{MONO}" font-size="12" fill="{GOLD}">✓ feitiço concluído · escala pronta!</text>')
+    b.append(f'<text class="done" x="{tx+14}" y="{ty+60}" font-family="{MONO}" font-size="12" fill="{GOLD}">✓ poder recebido · Atos 1:8</text>')
     b.append(f'<rect class="caret" x="{tx+tw-26}" y="{ty+30}" width="8" height="14" fill="{CYAN}"/>')
     # Frieren no circulo magico
     cx, cy = 660, 168
@@ -245,22 +245,21 @@ def head(b, kicker, title):
 
 def projects():
     W, H = 840, 210
-    # Elo01
+    # Valores Dunamis
     b = [DEFS, card(W, H)]
-    head(b, "01 / PRODUTO / EM CONSTRUÇÃO", "Elo01")
-    for i, ln in enumerate(["Plataforma web e mobile de escalas para igrejas:",
-                            "ministérios e voluntários organizados num só lugar."]):
-        b.append(f'<text x="44" y="{116 + i*22}" font-family="{SANS}" font-size="15" fill="{MUTED}">{ln}</text>')
+    head(b, "01 / VALORES / ESTILO DE VIDA", "Valores Dunamis")
+    b.append(f'<text x="44" y="116" font-family="{SANS}" font-size="14" font-style="italic" fill="{BLUE_L}">“Mas recebereis poder, ao descer sobre vós o Espírito Santo,</text>')
+    b.append(f'<text x="44" y="136" font-family="{SANS}" font-size="14" font-style="italic" fill="{BLUE_L}">e sereis minhas testemunhas…” <tspan font-style="normal" fill="{GOLD}">— Atos 1:8</tspan></text>')
     x = 44
-    for c in ["web", "mobile", "acesso antecipado"]:
-        wch = 18 + len(c) * 7.4
-        b.append(pixel_frame(x, 160, wch, 24, CARD2, LINE, 4))
-        b.append(f'<text x="{x + wch/2}" y="176" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{BLUE_L}">{c}</text>')
-        x += wch + 8
-    b.append(magic_circle(718, 105, 80))
-    b.append(elo_logo(661, 57, 1.0))
-    b += [sparkle(800, 40), sparkle(640, 180, "tw2", GOLD)]
-    write("proj-elo01", W, H, "".join(b), "Elo01")
+    for c in ["✦ Dunamis life style", "✦ Identidade Dunamis"]:
+        wch = 22 + len(c) * 7.4
+        b.append(pixel_frame(x, 158, wch, 26, CARD2, LINE, 4))
+        b.append(f'<text x="{x + wch/2}" y="175" text-anchor="middle" font-family="{MONO}" font-size="11.5" fill="{TEXT}">{c}</text>')
+        x += wch + 10
+    b.append(magic_circle(718, 105, 82))
+    b.append(frieren("jump", 650, 28, 150))
+    b += [sparkle(800, 40), sparkle(640, 180, "tw2", GOLD), sparkle(790, 175, "tw3", CYAN)]
+    write("proj-dunamis", W, H, "".join(b), "Valores Dunamis")
 
     # Find Be Tech
     steps = ["find", "design", "build", "evolve"]
@@ -335,7 +334,7 @@ README = """<p align="right">
 **Cofundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
 
 Construo plataformas digitais que resolvem problemas reais e conectam pessoas.
-Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
+Vivo e compartilho os **Valores Dunamis**: um estilo de vida guiado pelo poder do Espírito Santo.
 
 <p>
   <a href="#projetos-em-destaque"><img src="assets/nav-projetos{s}.svg" alt="Projetos" height="44"></a>
@@ -345,15 +344,15 @@ Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
 
 ## Projetos em destaque
 
-### 01 / Elo01
+### 01 / Valores Dunamis
 
-<a href="https://findbetech.com.br"><img src="assets/proj-elo01{s}.svg" width="100%" alt="Elo01: plataforma web e mobile de escalas para igrejas"></a>
+<img src="assets/proj-dunamis{s}.svg" width="100%" alt="Valores Dunamis: Dunamis life style e Identidade Dunamis. Atos 1:8">
 
-Plataforma web e mobile de escalas para igrejas: ministérios e voluntários organizados num só lugar.
+- **Dunamis life style**
+- **Identidade Dunamis**
 
-**Status:** em construção, com acesso antecipado · repositório privado
-
-<a href="https://findbetech.com.br"><img src="assets/btn-site{s}.svg" alt="Ver o site" height="44"></a>
+> “Mas recebereis poder, ao descer sobre vós o Espírito Santo, e sereis minhas testemunhas tanto em Jerusalém como em toda a Judeia e Samaria e até aos confins da terra.”
+> — **Atos 1:8**
 
 ### 02 / Find Be Tech
 

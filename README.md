@@ -11,7 +11,7 @@
 **Cofundador da [Find Be Tech](https://findbetech.com.br) · desenvolvedor**
 
 Construo plataformas digitais que resolvem problemas reais e conectam pessoas.
-Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
+Vivo e compartilho os **Valores Dunamis**: um estilo de vida guiado pelo poder do Espírito Santo.
 
 <p>
   <a href="#projetos-em-destaque"><img src="assets/nav-projetos.svg" alt="Projetos" height="44"></a>
@@ -21,15 +21,15 @@ Hoje o foco é o **Elo01**, uma plataforma de escalas para igrejas.
 
 ## Projetos em destaque
 
-### 01 / Elo01
+### 01 / Valores Dunamis
 
-<a href="https://findbetech.com.br"><img src="assets/proj-elo01.svg" width="100%" alt="Elo01: plataforma web e mobile de escalas para igrejas"></a>
+<img src="assets/proj-dunamis.svg" width="100%" alt="Valores Dunamis: Dunamis life style e Identidade Dunamis. Atos 1:8">
 
-Plataforma web e mobile de escalas para igrejas: ministérios e voluntários organizados num só lugar.
+- **Dunamis life style**
+- **Identidade Dunamis**
 
-**Status:** em construção, com acesso antecipado · repositório privado
-
-<a href="https://findbetech.com.br"><img src="assets/btn-site.svg" alt="Ver o site" height="44"></a>
+> “Mas recebereis poder, ao descer sobre vós o Espírito Santo, e sereis minhas testemunhas tanto em Jerusalém como em toda a Judeia e Samaria e até aos confins da terra.”
+> — **Atos 1:8**
 
 ### 02 / Find Be Tech
 
