@@ -12,73 +12,75 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
 # ---------------------------------------------------------------- paleta
-BG = "#0b1612"
-CARD = "#0f1f19"
-CARD2 = "#13271f"
-LINE = "#23453a"
-MINT = "#5fd3a0"
-MINT_L = "#a6f0cd"
-TEXT = "#e6f5ee"
-MUTED = "#8fb3a4"
-AMBER = "#ffd166"
-ORANGE = "#ff9f1c"
+# Noite de inverno, magia azul: tema maga elfa em pixel art.
+BG = "#070b1f"
+CARD = "#0b1230"
+CARD2 = "#111b45"
+LINE = "#28377a"
+MINT = "#5aa8ff"     # azul magia (nome mantido pra reaproveitar o resto)
+MINT_L = "#b4dcff"   # azul claro
+TEXT = "#eef4ff"
+MUTED = "#8c9dcc"
+AMBER = "#f2d27a"    # dourado
+ORANGE = "#6fe3ff"   # ciano do cristal
+CYAN = "#6fe3ff"
 
 SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace"
 
 PIX = {
-    "K": "#08130f",  # contorno
-    "b": "#5a3a22",  # marrom escuro
-    "B": "#8c5a34",  # marrom
-    "c": "#b9844f",  # focinho claro
-    "n": "#3b2414",  # narina / boca
-    "P": "#e98a8a",  # bochecha
-    "X": "#050505",  # oculos
-    "w": "#7d8f88",  # brilho da lente
-    "O": ORANGE,     # laranjinha na cabeca
-    "o": "#ffbf5e",  # brilho da laranja
-    "L": "#3fae6a",  # folha
-    "D": "#1d5e48",  # tampa do notebook
-    "G": MINT,       # logo (elos)
-    "M": MINT_L,     # base do notebook
+    "K": "#0a0f2a",  # contorno
+    "H": "#eef1ff",  # cabelo branco
+    "h": "#aab6dc",  # sombra do cabelo
+    "S": "#f7dfcc",  # pele
+    "s": "#e3b9a2",  # sombra da pele / boca
+    "E": "#3fbf86",  # olhos verdes
+    "W": "#f3f5fc",  # manto branco
+    "w": "#bfc8e6",  # sombra do manto
+    "G": "#e8c25a",  # dourado
+    "N": "#232a52",  # roupa escura
+    "J": "#6fe3ff",  # cristal
+    "j": "#e4f9ff",  # brilho do cristal
+    "T": "#7a5a3a",  # cajado
 }
 
-# ---------------------------------------------------------------- capivara dev
-# 24 x 28. Olha pra frente de oculos escuros, laranjinha na cabeca,
-# segurando o notebook (logo de dois elos na tampa).
-CAPY = [
-    "...........LL...........",
-    "..........KOoK..........",
-    ".........KOOOOK.........",
-    "....KK...KOOOOK...KK....",
-    "...KbbK...KKKK...KbbK...",
-    "...KbBKKKKKKKKKKKKBbK...",
-    "..KBBBBBBBBBBBBBBBBBBK..",
-    "..KBBBBBBBBBBBBBBBBBBK..",
-    "..KXXXXXXXBBBBXXXXXXXK..",
-    "..KBXwXXXXXXXXXXwXXXBK..",
-    "..KBXXwXXXBBBBXXwXXXBK..",
-    "..KBBXXXXBBBBBBXXXXBBK..",
-    "..KBBBBBBBBBBBBBBBBBBK..",
-    "..KBBBccccccccccccBBBK..",
-    "..KBBcccnnccccnncccBBK..",
-    "..KBBccccccccccccccBBK..",
-    "..KBPccccccccccccccPBK..",
-    "..KBBcccccnnnncccccBBK..",
-    "...KBBccccccccccccBBK...",
-    "....KKBBBBBBBBBBBBKK....",
-    "..KKKKKKKKKKKKKKKKKKKK..",
-    "..KcBKDDDDDDDDDDDDKBcK..",
-    "..KcBKDDDGGGGGGDDDKBcK..",
-    "..KKKKDDDGDGGDGDDDKKKK..",
-    ".....KDDDGGGGGGDDDK.....",
-    ".....KDDDDDDDDDDDDK.....",
-    "...KMMMMMMMMMMMMMMMMK...",
-    "...KKKKKKKKKKKKKKKKKK...",
+# ---------------------------------------------------------------- maga elfa
+# 24 x 28. Cabelo branco em duas marias-chiquinhas, orelhas pontudas,
+# olhos verdes, manto branco com detalhe dourado, cajado com cristal azul.
+MAGE = [
+    "....................KjK.",
+    "........KKKKKKK....KJjJK",
+    "......KKHHHHHHHKK..KJJJK",
+    ".....KHHHHHHHHHHHK..KJK.",
+    "....KHHHHHHHHHHHHHK.KGK.",
+    "....KHHhHHHHHHHhHHK.KTK.",
+    "....KHhSSSSSSSSShHK.KTK.",
+    "KK..KHSSSSSSSSSSSHK.KTK.",
+    "KSSKKHSEESSSSSEESHKKKTK.",
+    ".KSSSHSEESSSSSEESHSSKTK.",
+    "..KKKHSSSSSSSSSSSHKKKTK.",
+    "....KHSSSSSssSSSSHK.KTK.",
+    "...KHHKSSSSSSSSSKHHKKTK.",
+    "...KHHKNKSSSSSKNKHHKKTK.",
+    "..KHHKWWGNNNNNGWWKHKKTK.",
+    "..KHHKWWWGNNNGWWWKKSSTK.",
+    "..KHHKWWWWGGGWWWWWKSSTK.",
+    ".KHHKWWWWWWJWWWWWWKKKTK.",
+    ".KHhKWWWWWWWWWWWWWKhKTK.",
+    ".KHhKwWWWWWWWWWWWwKhKTK.",
+    ".KhK.KwWWWWWWWWWwK.KKTK.",
+    "..K..KwWWWWWWWWWwK...KTK",
+    ".....KwWWWWWWWWWwK...KTK",
+    "....KwwWWWWWWWWWwwK..KTK",
+    "....KGGGGGGGGGGGGGK..KTK",
+    ".....KNNK.....KNNK...KTK",
+    "....KKNNK.....KNNKK..KTK",
+    "....KKKKK.....KKKKK..KKK",
 ]
-for i, r in enumerate(CAPY):
+for i, r in enumerate(MAGE):
     assert len(r) == 24, (i, len(r), r)
-CAPY_W, CAPY_H = 24, len(CAPY)
+MAGE_W, MAGE_H = 24, len(MAGE)
+EYES = {(7, 8), (8, 8), (14, 8), (15, 8), (7, 9), (8, 9), (14, 9), (15, 9)}
 
 
 def rects(grid, only=None, skip=None, rows=None):
@@ -101,20 +103,64 @@ def rects(grid, only=None, skip=None, rows=None):
     return "".join(out)
 
 
-def capy(x, y, s, cls="capy"):
-    """Capivara em (x, y) com pixel de tamanho s. Partes animaveis com classe."""
-    top = set(range(0, 4))  # laranja + folha
-    body = rects(CAPY, skip="w", rows=set(range(4, CAPY_H)))
-    orange = rects(CAPY, rows=top)
-    glint = rects(CAPY, only="w")
+def mage(x, y, s, cls="capy"):
+    """Maga em (x, y) com pixel de tamanho s. Cristal brilha, olhos piscam."""
+    body = rects(MAGE, skip="Jj")
+    gem = rects(MAGE, only="Jj")
+    lids = "".join(f'<rect x="{ex}" y="{ey}" width="1" height="1" fill="{PIX["S"]}"/>' for ex, ey in EYES)
     return (
         f'<g transform="translate({x} {y}) scale({s})" shape-rendering="crispEdges">'
         f'<g class="{cls}">'
-        f'<g class="hop">{orange}</g>'
         f"{body}"
-        f'<g class="glint">{glint}</g>'
+        f'<g class="gem">{gem}</g>'
+        f'<rect class="glint" x="19" y="-1" width="5" height="5" fill="{CYAN}" opacity=".35"/>'
+        f'<g class="blink">{lids}</g>'
         f"</g></g>"
     )
+
+
+capy = mage  # compat
+
+
+FLOWER = [".B.", "BYB", ".B.", ".L.", ".L."]
+
+
+def flower(x, y, s=3, cls="sway", petal="#7fb8ff"):
+    col = {"B": petal, "Y": AMBER, "L": "#2f6a8a"}
+    r = []
+    for yy, row in enumerate(FLOWER):
+        for xx, ch in enumerate(row):
+            if ch != ".":
+                r.append(f'<rect x="{xx}" y="{yy}" width="1" height="1" fill="{col[ch]}"/>')
+    return (f'<g transform="translate({x} {y}) scale({s})" shape-rendering="crispEdges">'
+            f'<g class="{cls}">{"".join(r)}</g></g>')
+
+
+def stars(w, h, n, seed=7, y0=0):
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i in range(n):
+        x, y = rnd.randint(8, w - 8), rnd.randint(y0 + 6, h - 6)
+        sz = rnd.choice([2, 2, 2, 3])
+        cls = rnd.choice(["tw", "tw2", "tw3", ""])
+        out.append(f'<rect class="{cls}" x="{x}" y="{y}" width="{sz}" height="{sz}" fill="{rnd.choice([MINT_L, TEXT, CYAN])}" opacity=".7"/>')
+    return f'<g shape-rendering="crispEdges">{"".join(out)}</g>'
+
+
+def magic_circle(cx, cy, r, cls="spin"):
+    import math
+    pts = lambda k, off: " ".join(f"{cx + r*.78*math.cos(off + 2*math.pi*i/k):.1f},{cy + r*.78*math.sin(off + 2*math.pi*i/k):.1f}" for i in range(k))
+    runes = "".join(
+        f'<rect x="{cx + r*.9*math.cos(2*math.pi*i/16) - 2:.1f}" y="{cy + r*.9*math.sin(2*math.pi*i/16) - 2:.1f}" width="4" height="4" fill="{MINT_L}"/>'
+        for i in range(16))
+    return (f'<g class="{cls}" style="transform-origin:{cx}px {cy}px">'
+            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{MINT}" stroke-width="2" opacity=".8"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r*.82:.1f}" fill="none" stroke="{MINT}" stroke-width="1" stroke-dasharray="3 5" opacity=".8"/>'
+            f'<polygon points="{pts(3, -math.pi/2)}" fill="none" stroke="{CYAN}" stroke-width="1.5" opacity=".7"/>'
+            f'<polygon points="{pts(3, math.pi/2)}" fill="none" stroke="{CYAN}" stroke-width="1.5" opacity=".7"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{r*.4:.1f}" fill="none" stroke="{MINT_L}" stroke-width="1" opacity=".6"/>'
+            f'<g shape-rendering="crispEdges">{runes}</g></g>')
 
 
 # ---------------------------------------------------------------- CSS
